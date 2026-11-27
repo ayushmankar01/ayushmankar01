@@ -1,16 +1,95 @@
-## Hi there 👋
+# Hi, I'm Ayush Mankar 👋
 
-<!--
-**ayushmankar01/ayushmankar01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Data Analyst | Business Intelligence Enthusiast
+🎓 Integrated M.Tech – CSE (Artificial Intelligence) | VIT Bhopal University
+💡 Transforming raw data into actionable business insights
+🚀 Open to Internship Opportunities
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### 📊 Data Analytics & Visualization
+
+- Microsoft Power BI
+- Microsoft Excel
+- Exploratory Data Analysis (EDA)
+
+### 💻 Programming & Databases
+
+- Python
+- SQL
+- MySQL
+
+### 🧠 Python Libraries
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+### ⚙️ Tools & Technologies
+
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
+- MySQL Workbench
+
+### 📚 Currently Learning
+
+- Advanced SQL
+- Business Intelligence & Reporting
+- Statistical Data Analysis
+
+---
+
+## 🚀 Featured Projects
+
+### 🚕 OLA Ride Booking Analysis
+
+End-to-end ride booking analysis using Excel, MySQL and Power BI.
+
+- Analyzed over 103,000 ride bookings.
+- Evaluated revenue, cancellations and customer behavior.
+- Developed an interactive business intelligence dashboard.
+- Identified operational trends and business insights.
+
+### 📉 Customer Churn Analysis
+
+Interactive Power BI dashboard focused on customer retention and churn behavior.
+
+- Performed data cleaning and transformation using Power Query.
+- Developed KPIs and calculated measures using DAX.
+- Analyzed customer demographics and service usage.
+- Identified key factors influencing customer churn.
+
+### 💳 Credit Card Fraud Detection (Master's Thesis – In Progress)
+
+Machine learning-based system for identifying fraudulent credit card transactions.
+
+- Analyzed over 284,000 transaction records.
+- Implemented Logistic Regression, Random Forest and Decision Tree.
+- Addressed class imbalance in financial transaction data.
+- Developing an interactive fraud detection dashboard.
+
+---
+
+## 🎯 Currently Focused On
+
+- Data Analytics & Business Intelligence
+- SQL-based Business Problem Solving
+- Interactive Dashboard Development
+- Data Visualization & Storytelling
+- Machine Learning Applications
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [LinkedIn Profile](linkedin.com/in/ayushmankar01)
+- Email: [Contact Me](mailto:ayushmankar012@gmail.com)
+
+---
+
+*From raw data to meaningful decisions.*
