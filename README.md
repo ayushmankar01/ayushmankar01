@@ -87,7 +87,7 @@ Machine learning-based system for identifying fraudulent credit card transaction
 
 ## 📫 Connect With Me
 
-- LinkedIn: [LinkedIn Profile](linkedin.com/in/ayushmankar01)
+- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/ayushmankar01)
 - Email: [Contact Me](mailto:ayushmankar012@gmail.com)
 
 ---
