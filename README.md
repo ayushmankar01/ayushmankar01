@@ -20,6 +20,7 @@
 - Python
 - SQL
 - MySQL
+- R
 
 ### 🧠 Python Libraries
 
@@ -35,6 +36,11 @@
 - VS Code
 - Git & GitHub
 - MySQL Workbench
+
+### 🎨 Design & Prototyping
+
+- Figma
+- Framer
 
 ### 📚 Currently Learning
 
