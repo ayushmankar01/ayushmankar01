@@ -13,7 +13,6 @@
 
 - Microsoft Power BI
 - Microsoft Excel
-- Power Query & DAX
 - Exploratory Data Analysis (EDA)
 
 ### 💻 Programming & Databases
