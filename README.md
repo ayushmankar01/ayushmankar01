@@ -4,6 +4,7 @@
 🎓 Integrated M.Tech – CSE (Artificial Intelligence) | VIT Bhopal University  
 💡 Transforming raw data into actionable business insights  
 🚀 Open to Full-Time Data Analyst Roles & Internships
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-mankar.vercel.app/)
 ---
 
